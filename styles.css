@@ -1,0 +1,43 @@
+body {
+    min-width: 240px;
+    min-height: 360px;
+    background-color: #282828;
+}
+
+h1 {
+    color: #f6f6f6;
+    text-align: center;
+}
+
+p {
+    color: #f6f6f6;
+    font-size: medium;
+    text-align: center;
+}
+
+
+#ScribbleSpace {
+    min-width: 230px;
+    min-height: 250px;
+}
+
+.button-grp {
+    width: 100%;
+    align-items: center;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.clr{
+    background-color: rgb(255, 86, 86);
+    color: #f6f6f6;
+}
+
+.save
+{
+    background-color: rgb(73, 157, 222);
+    color: #f6f6f6;
+}
